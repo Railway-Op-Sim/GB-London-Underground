@@ -1,7 +1,7 @@
 # London Underground (2021)
 Representation of the London Underground network as of 2021, this simulation includes all London Underground routes.
 
-Original 2021 by Krizar, thanks to `nhunter91` for updating this for 2021.
+Original 2019 by Krizar, thanks to `nhunter91` for updating this for 2021.
 
 ![Image of Current State of Map](Images/London_Underground.bmp)
 
